@@ -8,7 +8,7 @@
 
 ### Notes:
 <!---    -->
-### Few data sources refresh are still in progress as of now.
+### All data sources are available now.
 <!--- END NOTES SECTION -->
 ***
 
