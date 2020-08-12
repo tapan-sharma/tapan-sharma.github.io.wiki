@@ -4,29 +4,31 @@
 
 # Data Insights & Analytics Data Source Refresh
 
-## As of: 8/11/2020 7:25 AM 
+## As of: 8/12/2020 6:25 AM 
 
 ### Notes:
 <!---    -->
-### All data sources are available now.
+### Load plan executions in ODI PROD is been stuck due to some of the scenarios are in waiting state for long time due to ODI agent or infrastructure issue. An incident (INC0702730) was already created for this which has been updated with current observations.
+
+Below is the current status of data sources.
 <!--- END NOTES SECTION -->
 ***
 
 | Data Source             | Tableau  |  GAH/IBI      | Hyperion/PBCS|
 | ------------            | :------: |  :----------: | :----------: |
-| AA Sub                  | &#x2705; | &#x2705;      | &#x2705;  |
-| AP Invoice              | &#x2705; | &#x2705;      | &#x2705;  |
-| AR Header               | &#x2705; | &#x2705;      | &#x2705;  |
-| AR Line                 | &#x2705; | &#x2705;      | __N/A__  |
-| Backlog                 | &#x2705; | &#x2705;      | &#x2705;  |
-| International Tax       | &#x2705; | &#x2705;      | &#x2705;  |
-| Inventory               | &#x2705; | &#x2705;      | &#x2705;  |
-| OPR                     | &#x2705; | &#x2705;      | &#x2705;  |
-| PA Labor Hours          | &#x2705; | &#x2705;      | __N/A__  |
-| PPR                     | &#x2705; | &#x2705;      | &#x2705;  |
-| Preliminary Orders      | &#x2705; | __N/A__       | __N/A__  |
-| Services Effective Cost | &#x2705; | __N/A__       | __N/A__  |
-| Services Projections    | &#x2705; | __N/A__       | &#x2705;  |
+| AA Sub                  | &#x274C; | &#x274C;      | &#x274C;  |
+| AP Invoice              | &#x274C; | &#x274C;      | &#x274C;  |
+| AR Header               | &#x274C; | &#x274C;      | &#x274C;  |
+| AR Line                 | &#x274C; | &#x274C;      | __N/A__  |
+| Backlog                 | &#x274C; | &#x274C;      | &#x274C;  |
+| International Tax       | &#x274C; | &#x274C;      | &#x274C;  |
+| Inventory               | &#x274C; | &#x274C;      | &#x274C;  |
+| OPR                     | &#x274C; | &#x274C;      | &#x274C;  |
+| PA Labor Hours          | &#x274C; | &#x274C;      | __N/A__  |
+| PPR                     | &#x274C; | &#x274C;      | &#x274C;  |
+| Preliminary Orders      | &#x274C; | __N/A__       | __N/A__  |
+| Services Effective Cost | &#x274C; | __N/A__       | __N/A__  |
+| Services Projections    | &#x274C; | __N/A__       | &#x274C;  |
 
 ***
 
