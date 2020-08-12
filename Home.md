@@ -8,7 +8,7 @@
 
 ### Notes:
 <!---    -->
-### Load plan executions in ODI PROD is been stuck due to some of the scenarios are in waiting state for long time due to ODI agent or infrastructure issue. An incident **INC0702730** was already created for this which has been updated with current observations.
+### Load plan executions in ODI PROD is been stuck due to some of the scenarios are in waiting state for long time due to ODI agent or infrastructure issue. An incident (INC0702730) **Bold** was already created for this which has been updated with current observations.
 
 ### Below is the current status of data sources: -
 <!--- END NOTES SECTION -->
