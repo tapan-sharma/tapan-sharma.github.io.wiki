@@ -14,7 +14,7 @@
 <!--- END NOTES SECTION -->
 ***
 
-| Data **Source**             | Tableau  |  GAH/IBI      | Hyperion/PBCS|
+| Data Source             | Tableau  |  GAH/IBI      | Hyperion/PBCS|
 | ------------            | :------: |  :----------: | :----------: |
 | AA Sub                  | &#x274C; | &#x274C;      | &#x274C;  |
 | AP Invoice              | &#x274C; | &#x274C;      | &#x274C;  |
