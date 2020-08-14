@@ -16,13 +16,13 @@
 
 | Data Source             | Tableau  |  GAH/IBI      | Hyperion/PBCS|
 | ------------            | :------: |  :----------: | :----------: |
-| AA Sub                  | &#x274C; | &#x274C;      | &#x274C;  |
+| AA Sub                  | &#x274C; | &#x2705;      | &#x2705;  |
 | AP Invoice              | &#x2705; | &#x2705;      | &#x2705;  |
 | AR Header               | &#x2705; | &#x2705;      | &#x2705;  |
 | AR Line                 | &#x274C; | &#x274C;      | __N/A__  |
 | Backlog                 | &#x2705; | &#x2705;      | &#x2705;  |
 | International Tax       | &#x2705; | &#x2705;      | &#x2705;  |
-| Inventory               | &#x274C; | &#x274C;      | &#x274C;  |
+| Inventory               | &#x2705; | &#x2705;      | &#x2705;  |
 | OPR                     | &#x274C; | &#x2705;      | &#x2705;  |
 | PA Labor Hours          | &#x274C; | &#x274C;      | __N/A__  |
 | PPR                     | &#x274C; | &#x274C;      | &#x274C;  |
