@@ -4,29 +4,29 @@
 
 # Data Insights & Analytics Data Source Refresh
 
-## As of: 8/12/2020 6:25 AM 
+## As of: 8/14/2020 6:30 AM
 
 ### Notes:
 <!---    -->
-### Load plan executions in ODI PROD is been stuck due to some of the scenarios are in waiting state for long time due to ODI agent or infrastructure issue. An incident (INC0702730) was already created for this which has been updated with current observations.
+ - Some of the data sources are being refreshed. Below is the current status. 
 
-### Below is the current status of data sources: -
+
 <!--- END NOTES SECTION -->
 ***
 
 | Data Source             | Tableau  |  GAH/IBI      | Hyperion/PBCS|
 | ------------            | :------: |  :----------: | :----------: |
 | AA Sub                  | &#x274C; | &#x274C;      | &#x274C;  |
-| AP Invoice              | &#x274C; | &#x274C;      | &#x274C;  |
-| AR Header               | &#x274C; | &#x274C;      | &#x274C;  |
+| AP Invoice              | &#x2705; | &#x2705;      | &#x2705;  |
+| AR Header               | &#x2705; | &#x2705;      | &#x2705;  |
 | AR Line                 | &#x274C; | &#x274C;      | __N/A__  |
-| Backlog                 | &#x274C; | &#x274C;      | &#x274C;  |
-| International Tax       | &#x274C; | &#x274C;      | &#x274C;  |
+| Backlog                 | &#x2705; | &#x2705;      | &#x2705;  |
+| International Tax       | &#x2705; | &#x2705;      | &#x2705;  |
 | Inventory               | &#x274C; | &#x274C;      | &#x274C;  |
-| OPR                     | &#x274C; | &#x274C;      | &#x274C;  |
+| OPR                     | &#x274C; | &#x2705;      | &#x2705;  |
 | PA Labor Hours          | &#x274C; | &#x274C;      | __N/A__  |
 | PPR                     | &#x274C; | &#x274C;      | &#x274C;  |
-| Preliminary Orders      | &#x274C; | __N/A__       | __N/A__  |
+| Preliminary Orders      | &#x2705; | __N/A__       | __N/A__  |
 | Services Effective Cost | &#x274C; | __N/A__       | __N/A__  |
 | Services Projections    | &#x274C; | __N/A__       | &#x274C;  |
 
