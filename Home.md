@@ -4,7 +4,7 @@
 
 # Data Insights & Analytics Data Source Refresh
 
-## As of: 8/14/2020 6:30 AM
+## As of: 8/14/2020 7:30 AM
 
 ### Notes:
 <!---    -->
