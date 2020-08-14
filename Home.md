@@ -4,7 +4,7 @@
 
 # Data Insights & Analytics Data Source Refresh
 
-## As of: 8/14/2020 7:30 AM
+## As of: 8/14/2020 6:30 AM
 
 ### Notes:
 <!---    -->
@@ -27,7 +27,7 @@
 | PA Labor Hours          | &#x274C; | &#x274C;      | __N/A__  |
 | PPR                     | &#x274C; | &#x274C;      | &#x274C;  |
 | Preliminary Orders      | &#x2705; | __N/A__       | __N/A__  |
-| Services Effective Cost | &#x274C; | __N/A__       | __N/A__  |
+| Services Effective Cost | &#x2705; | __N/A__       | __N/A__  |
 | Services Projections    | &#x274C; | __N/A__       | &#x274C;  |
 
 ***
